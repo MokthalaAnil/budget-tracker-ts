@@ -1,0 +1,28 @@
+{
+  "customers": [
+    {
+      "crin": "4567",
+      "name": "fdsadf",
+      "mobile": "96567",
+      "mailId": "ghgfg",
+      "id": 1
+    }
+  ],
+  "accounts": [
+    {
+      "accountNum": "3212",
+      "type": "Current",
+      "currentBalance": 2321,
+      "customerId": 1,
+      "id": 1
+    },
+    {
+      "accountNum": "456",
+      "type": "Current",
+      "currentBalance": 7788,
+      "customerId": 1,
+      "id": 2
+    }
+  ],
+  "transactions": []
+}
